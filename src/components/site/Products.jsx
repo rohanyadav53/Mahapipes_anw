@@ -23,15 +23,12 @@ const ICONS = {
 
 const IMAGES = {
   drip: "/products/drip-pipe.jpg",
-  pepsi:
-    "https://customer-assets.emergentagent.com/job_mahanandi-pipes/artifacts/3ao0oybk_pepsi%20drip%20main%20.jpg",
-  pvc: "https://customer-assets.emergentagent.com/job_mahanandi-pipes/artifacts/jmict1hv_PVC%20pipes%20.jpeg",
+  pepsi: "/products/pepsi.jpg",
+  pvc: "/products/pvc.jpeg",
   rain: "/products/rain-pipe.jpg",
-  sprinkler:
-    "https://customer-assets.emergentagent.com/job_mahanandi-pipes/artifacts/lm55kpk2_Screenshot%202026-06-20%20at%201.09.48%E2%80%AFAM.png",
-  hdpe: "https://customer-assets.emergentagent.com/job_mahanandi-pipes/artifacts/3cpvt3n5_HDPE%20coil.jpeg",
-  granules:
-    "https://customer-assets.emergentagent.com/job_mahanandi-pipes/artifacts/j0kubsrz_LD%20and%20LLDPE%20granules.jpeg",
+  sprinkler: "/products/sprinkler.png",
+  hdpe: "/products/hdpe.jpeg",
+  granules: "/products/granules.jpeg",
 };
 
 const ITEM_KEYS = ["drip", "pepsi", "pvc", "rain", "sprinkler", "hdpe", "granules"];

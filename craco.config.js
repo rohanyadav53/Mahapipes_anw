@@ -1,10 +1,9 @@
 const path = require("path");
-const { withVisualEdits } = require("@emergentbase/visual-edits/craco");
 
-module.exports = withVisualEdits({
+module.exports = {
   webpack: {
     alias: {
       "@": path.resolve(__dirname, "src"),
     },
   },
-});
+};

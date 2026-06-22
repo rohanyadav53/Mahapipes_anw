@@ -2,8 +2,7 @@ import React from "react";
 import { useLang } from "@/contexts/LanguageContext";
 import { MapPin } from "lucide-react";
 
-const HERITAGE_VIDEO =
-  "https://customer-assets.emergentagent.com/job_3e039678-5c4f-4502-aae0-b06f2d5063e5/artifacts/sswoexp7_80986a3e-4d28-49fc-994a-ff0f65a6d3e0.MP4";
+const HERITAGE_VIDEO = "/heritage.mp4";
 
 const Heritage = () => {
   const { t } = useLang();
