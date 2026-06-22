@@ -1,0 +1,5 @@
+/* Page-level overrides for Mahanandi Pipes */
+.App {
+    min-height: 100vh;
+    background-color: #f7f5f0;
+}
